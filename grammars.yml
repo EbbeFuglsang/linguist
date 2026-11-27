@@ -1286,6 +1286,8 @@ vendor/grammars/ucode-lsp:
 - source.ucode-template
 vendor/grammars/uiua-vscode:
 - source.uiua
+vendor/grammars/urscript-extension:
+- source.urscript
 vendor/grammars/verilog.tmbundle:
 - source.verilog
 vendor/grammars/verse-grammar:

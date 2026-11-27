@@ -21,6 +21,7 @@ extensions:
 - ".msg"
 - ".network"
 - ".resource"
+- ".script"
 - ".sd"
 - ".sol"
 - ".srv"

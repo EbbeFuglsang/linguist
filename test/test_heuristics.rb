@@ -1127,6 +1127,12 @@ class TestHeuristics < Minitest::Test
     })
   end
 
+  def test_script_by_heuristics
+    assert_heuristics({
+      "URScript" => all_fixtures("URScript", "*.script")
+    })
+  end
+
   def test_sd_by_heuristics
     assert_heuristics({
       "Vespa Schema Definition" => all_fixtures("Vespa Schema Definition", "*.sd"),
